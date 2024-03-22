@@ -1,0 +1,8 @@
+- **Photo Ownership:** Only post photos you own or have permission to use.
+- **Family Photos:** Children can be in your profile photo only if you are too (in your current age).
+- **No Nudity or Explicit Content:** Absolutely no nudity, pornography, or explicit content.
+- **Legal Behavior Only:** No images depicting illegal activities, drugs, violence, or obscene behavior.
+- **Appropriate Attire:** Swimwear is fine outdoors (like at a pool or beach) but not indoors. No underwear photos, and men, no shirtless pics unless you're at the beach.
+- **Photo Identification:** Include at least one clear photo of yourself alone to show who you are.
+- **No Hunting:** Hunting photos are not okay.
+- **Firearm Restrictions:** Photos with guns are not allowed.
