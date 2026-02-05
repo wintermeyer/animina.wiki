@@ -1,5 +1,5 @@
 - **Photo Ownership:** Only post photos you own or have permission to use.
-- **Avatar Photo:** The avatar should only display one adult who is looking into the camera. No group photo. It is fine if people are in the background but unrecognizable.
+- **Single Person Avatar Photo:** The avatar should only display one adult who is looking into the camera. No group photo. It is fine if people are in the background but unrecognizable.
 - **Family Photos:** Children can be in your profile photo only if you are too (in your current age).
 - **No Nudity or Explicit Content:** Absolutely no nudity, pornography, or explicit content.
 - **Legal Behavior Only:** No images depicting illegal activities, drugs, violence, or obscene behavior.
